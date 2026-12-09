@@ -817,7 +817,7 @@ LocalStack was evaluated as a free AWS emulator and rejected as a requirement: s
 
 ```text
 commerceflow/
-├── README.md                     recruiter-facing overview (written last, in M12)
+├── README.md                     the overview: what was measured, how to run it, where the docs are
 ├── pom.xml                       Maven parent: versions, plugins, module list
 ├── mvnw, mvnw.cmd, .mvn/         Maven Wrapper (no global Maven install needed)
 ├── .env.example                  every variable the stack reads, with safe local defaults
